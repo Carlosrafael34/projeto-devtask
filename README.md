@@ -1,14 +1,18 @@
-# projeto-devtask
-um projetinho que estou desevolvendo 
+# DevTask
 
-#  DevTask — Gerenciador de Estudos e Tarefas
+Gerenciador de estudos e tarefas desenvolvido com HTML, CSS e JavaScript.
 
-O **DevTask** é um projeto que estou desenvolvendo com o objetivo de facilitar a organização dos estudos e das tarefas do dia a dia.
+## Tecnologias
+- HTML5
+- CSS3
+- JavaScript
 
-A ideia surgiu da vontade de criar um sistema simples, bonito e funcional, onde seja possível organizar atividades, acompanhar o que já foi concluído e visualizar o que ainda precisa ser feito.
+## Como executar
+Abra o arquivo `index.html` no navegador ou utilize a extensão Live Server no VS Code.
 
-O DevTask está em desenvolvimento e novas melhorias serão adicionadas conforme meu aprendizado.
-
----
-
-**Desenvolvido por Carlos Rafael**
+## Funcionalidades planejadas
+- Cadastro e organização de tarefas
+- Acompanhamento de tarefas concluídas e pendentes
+- Filtros por matéria e prioridade
+- Salvamento com LocalStorage
+- Tema claro e escuro
