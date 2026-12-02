@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevTask | Meu painel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <h1 class="logo">DevTask</h1>
+
+            <nav class="menu">
+                <a href="#" class="menu-link active">Meu painel</a>
+                <a href="#" class="menu-link">Minhas tarefas</a>
+                <a href="#" class="menu-link">Matérias</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <p>Bem-vindo ao seu espaço de estudos!</p>
+            </header>
+
+            <section class="dashboard">
+                <h2>Meu painel</h2>
+                <p class="subtitle">Organize suas tarefas e acompanhe seu progresso.</p>
+
+                <div class="cards">
+                    <article class="card">
+                        <h3>Total de tarefas</h3>
+                        <p class="card-number" id="total-tarefas">0</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Concluídas</h3>
+                        <p class="card-number" id="tarefas-concluidas">0</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Pendentes</h3>
+                        <p class="card-number" id="tarefas-pendentes">0</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
