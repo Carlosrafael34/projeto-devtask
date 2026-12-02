@@ -1,0 +1,6 @@
+{
+  "appId": "br.com.carlosrafael.devtask",
+  "appName": "DevTask",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
